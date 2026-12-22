@@ -7,9 +7,23 @@ sections:
       ## 2026
       Duruflé - Requiem
 
+      Elgar - Chanson de Matin
+
+      Elgar - For the Fallen
+
+      Elgar - Nimrod
+
       Fauré - Cantique de Jean Racine
 
+      Parry - Blest Pair of Sirens
+
+      Parry - I was gald
+
+      Stanford - Songs of the Fleet
+
       Vierne - Messe Solennelle
+
+      Vaughan Williams - Senerade to Music
 
       ## 2025
       William Boyce - Symphony No. 1
