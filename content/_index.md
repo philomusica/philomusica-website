@@ -5,6 +5,16 @@ hero_image: '/img/philo-tewks-with-soloists-min.jpg'
 HeroImageText: "We are the music makers and we are the dreamers of dreams"
 header: "Philomusica"
 news:
+  - title: "Handel's Messiah"
+    body: |
+      After a well deserved break over Christmas, following their successful 60th Anniversary Concert, Philomusica returns in the New Year with a performance of Handel's Messiah in Pershore Abbey on Saturday 20 February 2027 at 7:30pm. Tickets are [now available](/tickets)!
+
+      We look forward to seeing you there!
+
+    images:
+      - image: /img/spring-2027-poster.png
+        image_description: Poster for Philomusica's performance of Handel's Messiah at Pershore Abbey at 7:30pm on Saturday 20th February 2027.
+
   - title: "Sixtieth Anniversary Success"
     body: |
       On 31 October the Philomusica Soloists, Chorus and Orchestra, conducted by Linda Parsons, gave our 60th anniversary concert in the magnificent surroundings of Tewkesbury Abbey
